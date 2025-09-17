@@ -1,0 +1,3 @@
+/* 
+ este archivo es para compartir todo lo que se relaciona y se puede reutilizar
+*/
